@@ -1,0 +1,5 @@
+ignoredBuiltDependencies:
+  - '@bufbuild/buf'
+  - esbuild
+  - sharp
+  - unrs-resolver

@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package connectrpc.price.v1;
+
+message PriceRequest {
+  string sentence = 1;
+}
+
+message PriceResponse {
+  string price = 1;
+}
+
+// ---- ADD THE NEW MESSAGES AND RPC FOR STREAMING ----
+
+// The client will send a list of tickers to watch.
+message StreamPricesRequest {
+  repeated string tickers = 1;
+}
+
+// The server will stream back price updates.
+message StreamPricesResponse {
+  string name = 1;
+  string price = 2;
+}
+
+service PriceService {
+  // This is your old unary RPC for single lookups
+  rpc Price(PriceRequest) returns (PriceResponse) {}
+  
+  // This is the new streaming RPC
+  rpc StreamPrices(StreamPricesRequest) returns (stream StreamPricesResponse) {}
+}

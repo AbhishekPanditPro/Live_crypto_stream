@@ -1,0 +1,26 @@
+{
+  "name": "playwrith",
+  "version": "1.0.0",
+  "description": "A Playwright script to stream cryptocurrency prices from TradingView.",
+  "main": "crypto_stream_test.ts",
+  "scripts": {
+    "start": "ts-node crypto_stream_test.ts"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "crypto",
+    "tradingview"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.42.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.3"
+  }
+}
+

@@ -1,0 +1,132 @@
+/* create body with full width and height */
+
+main{
+    display: flex;  
+    flex-direction: column;    
+    border: 2px solid red;
+    height: 100vh;
+    width: 100vw;
+    /* justify-content: center; */
+    align-items: center;
+
+}
+
+.input-container{
+    width: 70%;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+
+}
+
+.addCrypto{
+    width: 79%;
+    font-size: 2rem;
+    padding: 11px;
+    background-color: rgb(225, 195, 195);
+    border-radius: 15px;
+    border: none;
+    color: black;
+}
+
+.input-button-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap; 
+    justify-content: space-between;
+}
+.input-button-container button{
+    min-width: 100px;
+    width: 18%;
+    padding: 11px;
+    font-size: 2rem;
+    border-radius: 15px;
+
+}
+
+.error-message{
+    color: red;
+    font-size: 1.5rem;
+    margin-top: 20px;
+    height: 30px;
+}
+
+
+.cryptoList{
+    margin-top: 50px;
+    list-style: none;
+}
+
+.cryptoItem{
+
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    background-color: rgb(225, 195, 195);
+    color: black;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+    gap:20px;
+    
+    
+    justify-content: space-between;
+}
+.cryptoInfo{
+    display: flex;
+    padding-left: 20px;
+    align-items: center;
+    justify-content: space-between;
+   
+    width: 90%;  
+    
+
+}
+.remove{
+    width: 40px;
+    height: 40px;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-right: 10px;
+    
+
+}
+.remove:hover{
+    background-color: rgb(192, 146, 146);
+    
+}
+
+
+
+.loader {
+  width: 50px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 8px solid #514b82;
+  animation:
+    l20-1 0.8s infinite linear alternate,
+    l20-2 1.6s infinite linear;
+}
+@keyframes l20-1{
+   0%    {clip-path: polygon(50% 50%,0       0,  50%   0%,  50%    0%, 50%    0%, 50%    0%, 50%    0% )}
+   12.5% {clip-path: polygon(50% 50%,0       0,  50%   0%,  100%   0%, 100%   0%, 100%   0%, 100%   0% )}
+   25%   {clip-path: polygon(50% 50%,0       0,  50%   0%,  100%   0%, 100% 100%, 100% 100%, 100% 100% )}
+   50%   {clip-path: polygon(50% 50%,0       0,  50%   0%,  100%   0%, 100% 100%, 50%  100%, 0%   100% )}
+   62.5% {clip-path: polygon(50% 50%,100%    0, 100%   0%,  100%   0%, 100% 100%, 50%  100%, 0%   100% )}
+   75%   {clip-path: polygon(50% 50%,100% 100%, 100% 100%,  100% 100%, 100% 100%, 50%  100%, 0%   100% )}
+   100%  {clip-path: polygon(50% 50%,50%  100%,  50% 100%,   50% 100%,  50% 100%, 50%  100%, 0%   100% )}
+}
+@keyframes l20-2{ 
+  0%    {transform:scaleY(1)  rotate(0deg)}
+  49.99%{transform:scaleY(1)  rotate(135deg)}
+  50%   {transform:scaleY(-1) rotate(0deg)}
+  100%  {transform:scaleY(-1) rotate(-135deg)}
+}
+
+
+.price { font-weight: 400; }
+.price--flash { font-weight: 800; } /* stays for 1s via JS timer */

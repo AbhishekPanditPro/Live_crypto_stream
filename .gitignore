@@ -1,0 +1,25 @@
+# Node
+node_modules/
+# Next.js build
+.next/
+out/
+# build output
+dist/
+# dotenv
+.env
+# macOS
+.DS_Store
+# local envs and caches
+.vscode/
+.idea/
+.cache/
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+# coverage
+coverage/
+# vercel
+.vercel/
+# lock files (you may prefer to keep lockfiles in repo)
+# pnpm-lock.yaml
